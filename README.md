@@ -1,1 +1,1 @@
-# Nordsken
+Nordsken is a meticulously curated reimagining of Skyrim, built around immersive Nordic fantasy, breathtaking visual fidelity, meaningful progression and a challenging, living world. Every addition is selected with a focus on cohesion, authenticity, stability and technical excellence.
